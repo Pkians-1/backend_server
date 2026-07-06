@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+greenlet
+aiosqlite
+asyncpg
+python-dotenv
+google-auth
+requests
+PyJWT
+passlib[bcrypt]
+pydantic[email]
+alembic
+pytest
+httpx
